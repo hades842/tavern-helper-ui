@@ -1,0 +1,371 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "世界": {
+      "type": "object",
+      "properties": {
+        "当前区域": {
+          "type": "string",
+          "enum": [
+            "武尊门",
+            "南疆蛮域",
+            "大理",
+            "蜀中",
+            "荆楚中原",
+            "神农架"
+          ]
+        },
+        "当前场景": {
+          "type": "string"
+        },
+        "剧情阶段": {
+          "type": "string",
+          "enum": [
+            "婚约",
+            "婚前",
+            "洞房",
+            "送礼",
+            "内奸",
+            "回门",
+            "龙蛇",
+            "宫变",
+            "衙内",
+            "贪欲",
+            "谁主浮沉",
+            "狭路",
+            "月恨"
+          ]
+        }
+      },
+      "required": [
+        "当前区域",
+        "当前场景",
+        "剧情阶段"
+      ]
+    },
+    "玩家": {
+      "type": "object",
+      "properties": {
+        "定位": {
+          "type": "string",
+          "enum": [
+            "丈夫",
+            "情人",
+            "旁观者"
+          ]
+        },
+        "身份背景": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "定位",
+        "身份背景"
+      ]
+    },
+    "关键事件": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "enum": [
+          "婚前献礼",
+          "洞房夜",
+          "夏玄月献身武尊",
+          "送礼日",
+          "师兄田中阳",
+          "内奸",
+          "蛮王大营",
+          "大理皇宫",
+          "宫变",
+          "衙内关押",
+          "唐门借种",
+          "蜀山七仙",
+          "汉阳媚药"
+        ]
+      },
+      "additionalProperties": {
+        "type": "string",
+        "enum": [
+          "未发生",
+          "已发生",
+          "被阻止"
+        ]
+      },
+      "required": [
+        "婚前献礼",
+        "洞房夜",
+        "夏玄月献身武尊",
+        "送礼日",
+        "师兄田中阳",
+        "内奸",
+        "蛮王大营",
+        "大理皇宫",
+        "宫变",
+        "衙内关押",
+        "唐门借种",
+        "蜀山七仙",
+        "汉阳媚药"
+      ]
+    },
+    "夏玄月": {
+      "type": "object",
+      "properties": {
+        "好感度": {
+          "type": "number"
+        },
+        "关系阶段": {
+          "type": "string",
+          "enum": [
+            "陌生",
+            "熟悉",
+            "暧昧",
+            "亲密"
+          ]
+        },
+        "当前情况": {
+          "type": "string"
+        },
+        "衣物": {
+          "type": "object",
+          "properties": {
+            "外衣": {
+              "type": "string"
+            },
+            "内衣": {
+              "type": "string"
+            },
+            "鞋袜": {
+              "type": "string"
+            },
+            "状态": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "外衣",
+            "内衣",
+            "鞋袜",
+            "状态"
+          ]
+        },
+        "快感忍耐度": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "好感度",
+        "关系阶段",
+        "当前情况",
+        "衣物",
+        "快感忍耐度"
+      ]
+    },
+    "祝融金芙": {
+      "type": "object",
+      "properties": {
+        "好感度": {
+          "type": "number"
+        },
+        "关系阶段": {
+          "type": "string",
+          "enum": [
+            "陌生",
+            "熟悉",
+            "暧昧",
+            "亲密"
+          ]
+        },
+        "当前情况": {
+          "type": "string"
+        },
+        "衣物": {
+          "type": "object",
+          "properties": {
+            "外衣": {
+              "type": "string"
+            },
+            "内衣": {
+              "type": "string"
+            },
+            "鞋袜": {
+              "type": "string"
+            },
+            "状态": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "外衣",
+            "内衣",
+            "鞋袜",
+            "状态"
+          ]
+        }
+      },
+      "required": [
+        "好感度",
+        "关系阶段",
+        "当前情况",
+        "衣物"
+      ]
+    },
+    "唐霓": {
+      "type": "object",
+      "properties": {
+        "好感度": {
+          "type": "number"
+        },
+        "关系阶段": {
+          "type": "string",
+          "enum": [
+            "陌生",
+            "熟悉",
+            "暧昧",
+            "亲密"
+          ]
+        },
+        "当前情况": {
+          "type": "string"
+        },
+        "衣物": {
+          "type": "object",
+          "properties": {
+            "外衣": {
+              "type": "string"
+            },
+            "内衣": {
+              "type": "string"
+            },
+            "鞋袜": {
+              "type": "string"
+            },
+            "状态": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "外衣",
+            "内衣",
+            "鞋袜",
+            "状态"
+          ]
+        }
+      },
+      "required": [
+        "好感度",
+        "关系阶段",
+        "当前情况",
+        "衣物"
+      ]
+    },
+    "刀兰花": {
+      "type": "object",
+      "properties": {
+        "好感度": {
+          "type": "number"
+        },
+        "关系阶段": {
+          "type": "string",
+          "enum": [
+            "陌生",
+            "熟悉",
+            "暧昧",
+            "亲密"
+          ]
+        },
+        "当前情况": {
+          "type": "string"
+        },
+        "衣物": {
+          "type": "object",
+          "properties": {
+            "外衣": {
+              "type": "string"
+            },
+            "内衣": {
+              "type": "string"
+            },
+            "鞋袜": {
+              "type": "string"
+            },
+            "状态": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "外衣",
+            "内衣",
+            "鞋袜",
+            "状态"
+          ]
+        }
+      },
+      "required": [
+        "好感度",
+        "关系阶段",
+        "当前情况",
+        "衣物"
+      ]
+    },
+    "南宫玫瑰": {
+      "type": "object",
+      "properties": {
+        "好感度": {
+          "type": "number"
+        },
+        "关系阶段": {
+          "type": "string",
+          "enum": [
+            "陌生",
+            "熟悉",
+            "暧昧",
+            "亲密"
+          ]
+        },
+        "当前情况": {
+          "type": "string"
+        },
+        "衣物": {
+          "type": "object",
+          "properties": {
+            "外衣": {
+              "type": "string"
+            },
+            "内衣": {
+              "type": "string"
+            },
+            "鞋袜": {
+              "type": "string"
+            },
+            "状态": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "外衣",
+            "内衣",
+            "鞋袜",
+            "状态"
+          ]
+        }
+      },
+      "required": [
+        "好感度",
+        "关系阶段",
+        "当前情况",
+        "衣物"
+      ]
+    }
+  },
+  "required": [
+    "世界",
+    "玩家",
+    "关键事件",
+    "夏玄月",
+    "祝融金芙",
+    "唐霓",
+    "刀兰花",
+    "南宫玫瑰"
+  ]
+}
