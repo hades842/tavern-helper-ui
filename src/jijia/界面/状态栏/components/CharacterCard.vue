@@ -2,6 +2,7 @@
   <div class="char-card" :class="{ 'in-squad': data.是否在小队 }">
     <div class="char-head">
       <span class="name">{{ name }}</span>
+      <span v-if="data.机甲代号" class="code">「{{ data.机甲代号 }}」</span>
       <span class="rank">{{ data.等级 }}</span>
       <span v-if="data.是否在小队" class="squad-badge">小队</span>
     </div>
@@ -22,6 +23,11 @@
         <span class="state" :class="stateClass">{{ data.状态 }}</span>
       </div>
     </div>
+    <div class="char-meta">
+      <span class="meta"><span class="label">框架</span>{{ data.框架类型 || '—' }}</span>
+      <span class="meta"><span class="label">武器</span>{{ data.武器类型 || '—' }}</span>
+      <span v-if="data.作战风格" class="meta"><span class="label">风格</span>{{ data.作战风格 }}</span>
+    </div>
   </div>
 </template>
 
@@ -36,6 +42,10 @@ const props = defineProps<{
     好感度: number;
     状态: string;
     是否在小队: boolean;
+    机甲代号: string;
+    框架类型: string;
+    武器类型: string;
+    作战风格: string;
   };
 }>();
 
@@ -77,6 +87,10 @@ const stateClass = computed(() => {
 .name {
   font-weight: 600;
   color: var(--c-text);
+}
+
+.code {
+  color: var(--c-accent);
 }
 
 .rank {
@@ -162,5 +176,24 @@ const stateClass = computed(() => {
 .state-muted {
   color: var(--c-text-muted);
   border: 1px solid var(--c-text-muted);
+}
+
+.char-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid var(--c-border);
+}
+
+.meta {
+  font-size: 12px;
+  color: var(--c-text);
+}
+
+.meta .label {
+  color: var(--c-text-muted);
+  margin-right: 4px;
 }
 </style>

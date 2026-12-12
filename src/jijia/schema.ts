@@ -14,6 +14,10 @@ export const Schema = z.object({
       好感度: z.coerce.number().transform(v => _.clamp(v, 0, 100)),
       状态: z.enum(['正常', '厄洛斯影响', '欲虫侵蚀', '受伤', '疲惫']),
       是否在小队: z.boolean(),
+      机甲代号: z.string(),
+      框架类型: z.enum(['轻型', '中型', '重型']),
+      武器类型: z.enum(['近战', '远程']),
+      作战风格: z.string(),
     }),
   ),
 });
