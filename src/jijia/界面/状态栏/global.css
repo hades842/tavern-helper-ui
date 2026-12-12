@@ -1,0 +1,18 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* 功能语义配色：未来科幻军事 + 厄洛斯情欲 */
+  --c-primary: #4fc3f7;      /* 机甲 HUD 冷青，标题、等级徽章 */
+  --c-surface: #16181d;      /* 军事仪表深灰黑，背景 */
+  --c-surface-2: #1f232a;    /* 次级背景，展开区、卡片 */
+  --c-accent: #b388ff;       /* 厄洛斯暗紫，好感度进度条 */
+  --c-danger: #e53935;       /* 欲虫侵蚀暗红，危险状态 */
+  --c-warning: #f9a825;      /* 预警黄，受伤 */
+  --c-border: #2c313a;
+  --c-text: #e6e9ef;
+  --c-text-muted: #8a929e;
+}

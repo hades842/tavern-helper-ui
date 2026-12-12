@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "系统": {
+      "type": "object",
+      "properties": {
+        "当前日期": {
+          "type": "string"
+        },
+        "当前时间段": {
+          "type": "string",
+          "enum": [
+            "早",
+            "午",
+            "晚",
+            "夜"
+          ]
+        },
+        "当前位置": {
+          "type": "string"
+        },
+        "主要任务": {
+          "type": "string"
+        },
+        "次要任务": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "当前日期",
+        "当前时间段",
+        "当前位置",
+        "主要任务",
+        "次要任务"
+      ]
+    },
+    "战姬": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "description": "战姬名"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "等级": {
+            "type": "string",
+            "enum": [
+              "列兵",
+              "军士",
+              "精锐",
+              "特种",
+              "王牌",
+              "英雄"
+            ]
+          },
+          "榜内名次": {
+            "type": "number"
+          },
+          "好感度": {
+            "type": "number"
+          },
+          "状态": {
+            "type": "string",
+            "enum": [
+              "正常",
+              "厄洛斯影响",
+              "欲虫侵蚀",
+              "受伤",
+              "疲惫"
+            ]
+          },
+          "是否在小队": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "等级",
+          "榜内名次",
+          "好感度",
+          "状态",
+          "是否在小队"
+        ]
+      }
+    }
+  },
+  "required": [
+    "系统",
+    "战姬"
+  ]
+}
