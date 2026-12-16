@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "系统": {
+      "type": "object",
+      "properties": {
+        "日期": {
+          "default": "",
+          "type": "string",
+          "description": "当前场景日期，格式 YYYY/MM/DD"
+        },
+        "时间段": {
+          "default": "清晨",
+          "type": "string",
+          "enum": [
+            "清晨",
+            "上午",
+            "中午",
+            "下午",
+            "傍晚",
+            "夜晚",
+            "深夜"
+          ]
+        },
+        "当前位置": {
+          "default": "",
+          "type": "string"
+        },
+        "当前NSFW场景": {
+          "default": {},
+          "type": "object",
+          "properties": {
+            "女角": {
+              "$ref": "#/$defs/__schema0"
+            },
+            "男角": {
+              "$ref": "#/$defs/__schema1"
+            },
+            "地点": {
+              "$ref": "#/$defs/__schema2"
+            },
+            "行为": {
+              "$ref": "#/$defs/__schema3"
+            },
+            "程度": {
+              "$ref": "#/$defs/__schema4"
+            }
+          },
+          "description": "当前正在进行的 NSFW 场景，无 NSFW 场景时各字段为空"
+        }
+      }
+    },
+    "女性": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "enum": [
+          "白洁",
+          "张敏",
+          "孙倩",
+          "陈美红",
+          "柳梦若",
+          "苏婉",
+          "林静",
+          "陈妍",
+          "甜甜",
+          "秦岚",
+          "沈月"
+        ],
+        "description": "女性角色名"
+      },
+      "additionalProperties": {
+        "default": {},
+        "type": "object",
+        "properties": {
+          "沉沦度": {
+            "default": 0,
+            "type": "number"
+          },
+          "关系进度": {
+            "default": "陌生",
+            "type": "string",
+            "enum": [
+              "陌生",
+              "相识",
+              "暧昧",
+              "亲密",
+              "沉沦"
+            ]
+          },
+          "好感度": {
+            "default": 0,
+            "type": "number"
+          }
+        }
+      }
+    },
+    "剧情": {
+      "type": "object",
+      "properties": {
+        "主线阶段": {
+          "default": "",
+          "type": "string"
+        }
+      }
+    }
+  },
+  "required": [
+    "系统",
+    "女性",
+    "剧情"
+  ],
+  "$defs": {
+    "__schema0": {
+      "default": "",
+      "type": "string"
+    },
+    "__schema1": {
+      "default": "",
+      "type": "string"
+    },
+    "__schema2": {
+      "default": "",
+      "type": "string"
+    },
+    "__schema3": {
+      "default": "",
+      "type": "string"
+    },
+    "__schema4": {
+      "default": "",
+      "type": "string"
+    }
+  }
+}
